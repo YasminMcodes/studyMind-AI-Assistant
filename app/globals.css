@@ -1,5 +1,8 @@
 @import "tailwindcss";
 
+/* Ensure Tailwind's `dark:` utilities respond to a `.dark` class. */
+@custom-variant dark (&:where(.dark, .dark *));
+
 :root {
   --background: #ffffff;
   --foreground: #171717;
